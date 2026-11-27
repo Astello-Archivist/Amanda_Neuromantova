@@ -587,6 +587,41 @@
       "picture_type": 3,
       "mime": "image/jpeg",
       "sha256": "8cb1378553975053cbca461f2dbbe2c696666724ac08b060ef5575ee5f933cc0"
+    },
+    {
+      "track_id": "CHD-0178",
+      "path": "covers/CHD-0178-1.jpg",
+      "picture_type": 3,
+      "mime": "image/jpeg",
+      "sha256": "3289d3d178b4b0ff0df1912a7089b20b9a6f03f538b8bd407e7b5eeb7b6a8569"
+    },
+    {
+      "track_id": "CHD-0179",
+      "path": "covers/CHD-0179-1.jpg",
+      "picture_type": 3,
+      "mime": "image/jpeg",
+      "sha256": "b37e6b69adea40c64f16f62b18782907293dac5010d4b0fe8074ae4b7406d01e"
+    },
+    {
+      "track_id": "CHD-0180",
+      "path": "covers/CHD-0180-1.jpg",
+      "picture_type": 3,
+      "mime": "image/jpeg",
+      "sha256": "c0b8bf157319f3eb22f86e24ebbca9d0c4a5b8f8d081873efdd334f79213209f"
+    },
+    {
+      "track_id": "CHD-0181",
+      "path": "covers/CHD-0181-1.jpg",
+      "picture_type": 3,
+      "mime": "image/jpeg",
+      "sha256": "0a7f6c6db66fae8a19495450afbd1a481de61eb9cc9d478e0df94460e629b3f0"
+    },
+    {
+      "track_id": "CHD-0182",
+      "path": "covers/CHD-0182-1.jpg",
+      "picture_type": 3,
+      "mime": "image/jpeg",
+      "sha256": "397c3c3de62e5495cfbc3e0fc7aff19a5d2049b145448b5f8a70c2a5f3987463"
     }
   ],
   "errors": []

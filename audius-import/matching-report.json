@@ -14,23 +14,23 @@
     {
       "handle": "astello",
       "url": "https://audius.co/astello",
-      "public_tracks": 226,
-      "selected_links": 174,
-      "retrieved_at": "2026-10-31T00:57:36.633710+03:00"
+      "public_tracks": 230,
+      "selected_links": 178,
+      "retrieved_at": "2026-11-27T23:05:53.181640+03:00"
     }
   ],
-  "catalog_tracks": 177,
-  "audius_tracks": 328,
-  "checked_at": "2026-10-31T00:57:36.633710+03:00",
+  "catalog_tracks": 182,
+  "audius_tracks": 332,
+  "checked_at": "2026-11-27T23:05:53.181640+03:00",
   "duration_tolerance_seconds": 1.1,
   "applied": true,
-  "added_links": 2,
+  "added_links": 4,
   "replaced_links": 0,
   "preferred_profile": "astello",
-  "already_linked": 172,
-  "catalog_audius_links": 174,
-  "confident_matches": 174,
-  "review_count": 3,
+  "already_linked": 174,
+  "catalog_audius_links": 178,
+  "confident_matches": 178,
+  "review_count": 4,
   "duration_corrections": [
     {
       "id": "CHD-0006",
@@ -3596,7 +3596,7 @@
       "source_handle": "astello",
       "delta_seconds": 0.6,
       "original_file_cid": "baeaaaiqsec2dh3oi2yi6rag6gnwl5hejmzxcupigrxp7avsnryansolfx3pto",
-      "action": "added",
+      "action": "already_present",
       "equivalent_uploads": [
         {
           "id": "aby211Q",
@@ -3615,11 +3615,87 @@
       "source_handle": "astello",
       "delta_seconds": 0.464,
       "original_file_cid": "baeaaaiqsedwebxugnlj3e4tgja5ldxr4mgstosdylgsbpmodfyxvamnos2pfg",
-      "action": "added",
+      "action": "already_present",
       "equivalent_uploads": [
         {
           "id": "bV17mpb",
           "url": "https://audius.co/Astello/кисик-хлебушек-в-жиже"
+        }
+      ]
+    },
+    {
+      "catalog_id": "CHD-0178",
+      "catalog_file": "Агонит - Ривендер V2.mp3",
+      "catalog_seconds": 233.592,
+      "audius_id": "GJKd2Jw",
+      "audius_title": "Агонит - Ривендер V2",
+      "audius_seconds": 233,
+      "audius_url": "https://audius.co/Astello/агонит-ривендер-v2",
+      "source_handle": "astello",
+      "delta_seconds": 0.592,
+      "original_file_cid": "baeaaaiqsedq2bwzglrmfa6vym5hdos23y3oha253dah47nqsycbc7x6otgi2u",
+      "action": "added",
+      "equivalent_uploads": [
+        {
+          "id": "GJKd2Jw",
+          "url": "https://audius.co/Astello/агонит-ривендер-v2"
+        }
+      ]
+    },
+    {
+      "catalog_id": "CHD-0180",
+      "catalog_file": "Грибной Лаг.mp3",
+      "catalog_seconds": 330.0,
+      "audius_id": "QQaWEA3",
+      "audius_title": "Грибной Лаг",
+      "audius_seconds": 330,
+      "audius_url": "https://audius.co/Astello/грибной-лаг",
+      "source_handle": "astello",
+      "delta_seconds": 0.0,
+      "original_file_cid": "baeaaaiqsebmju4attv7rshx5tg44izz3mofkghha3dzwa2q55rodktwgenomi",
+      "action": "added",
+      "equivalent_uploads": [
+        {
+          "id": "QQaWEA3",
+          "url": "https://audius.co/Astello/грибной-лаг"
+        }
+      ]
+    },
+    {
+      "catalog_id": "CHD-0181",
+      "catalog_file": "Грибной Рок.mp3",
+      "catalog_seconds": 301.2,
+      "audius_id": "P9o72WX",
+      "audius_title": "Грибной Рок",
+      "audius_seconds": 301,
+      "audius_url": "https://audius.co/Astello/грибной-рок",
+      "source_handle": "astello",
+      "delta_seconds": 0.2,
+      "original_file_cid": "baeaaaiqsedlrw325yamimcu3qqmuelnktmkreuzfn57rlrsnilmo5p5eejbcm",
+      "action": "added",
+      "equivalent_uploads": [
+        {
+          "id": "P9o72WX",
+          "url": "https://audius.co/Astello/грибной-рок"
+        }
+      ]
+    },
+    {
+      "catalog_id": "CHD-0182",
+      "catalog_file": "СОСОКУНЬ.mp3",
+      "catalog_seconds": 225.792,
+      "audius_id": "51B97gV",
+      "audius_title": "СОСОКУНЬ",
+      "audius_seconds": 225,
+      "audius_url": "https://audius.co/Astello/сосокунь",
+      "source_handle": "astello",
+      "delta_seconds": 0.792,
+      "original_file_cid": "baeaaaiqsec2k7747mgff4xlv5zzg4ht4hstesvzph4bnep6c3xyfiyxqbh2zu",
+      "action": "added",
+      "equivalent_uploads": [
+        {
+          "id": "51B97gV",
+          "url": "https://audius.co/Astello/сосокунь"
         }
       ]
     }
@@ -3639,21 +3715,27 @@
       "catalog_id": "CHD-0177",
       "file": "Эд - Я ЗВЕРЬ.mp3",
       "reason": "no_name_and_duration_match"
+    },
+    {
+      "catalog_id": "CHD-0179",
+      "file": "Агонит - Ривендер.mp3",
+      "reason": "no_name_and_duration_match"
     }
   ],
   "unlinked_catalog_ids": [
     "CHD-0173",
     "CHD-0176",
-    "CHD-0177"
+    "CHD-0177",
+    "CHD-0179"
   ],
   "import_audit": {
-    "date": "2026-10-31",
+    "date": "2026-11-27",
     "new_catalog_ids": [
-      "CHD-0173",
-      "CHD-0174",
-      "CHD-0175",
-      "CHD-0176",
-      "CHD-0177"
+      "CHD-0178",
+      "CHD-0179",
+      "CHD-0180",
+      "CHD-0181",
+      "CHD-0182"
     ],
     "source": "MP3 embedded metadata, lyrics and cover art; original audio unchanged"
   }

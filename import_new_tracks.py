@@ -67,10 +67,37 @@ EDITS={
   'summary':'В Вернворте Фулгрим насмехается над нищим Мирддином и получает проклятие. Эд сохранён под именем из песни; тождество с Эдвархейдом не утверждается.',
   'items':[]},
 }
+EDITS.update({
+ 'Агонит - Ривендер.mp3': {
+  'artist':'Агонит','title':'Ривендер','genre':'Вич-хаус | Чиптюн | Индастриал','language':'Русский',
+  'characters':['Агонит','Ривендер','Борг','Морверон','Нагвар'],'items':['Тотем Борга'],
+  'summary':'Агонит и Ривендер мчатся на мёртвом скакуне через туман, Стратхольм и воспоминания о Lineage 2. Упомянуты исчезновение тотема Борга и Нагвара, голос Морверона и командир Чёрной Длани. Первая версия: 240 секунд; не объединена с V2, у которой другой текст и длительность.'},
+ 'Агонит - Ривендер V2.mp3': {
+  'artist':'Агонит','title':'Ривендер V2','genre':'Вич-хаус | Чиптюн | Индастриал','language':'Русский',
+  'characters':['Агонит','Ривендер','Борг','Морверон'],'items':['Тотем Борга'],
+  'summary':'Вторая версия мрачной поездки Агонита и Ривендера на мёртвом скакуне. Изменены куплет, припев и финал; Нагвар в этой версии не упомянут. Суффикс V2 взят из имени файла, исходный заголовок метаданных сохранён.'},
+ 'Грибной Лаг.mp3': {
+  'artist':'kazakhstansupergut','title':'Грибной Лаг','genre':'Психоделический даб | Электроника','language':'Русский',
+  'characters':['Эдвархейд','Борг','Галедар','Агонит','Морверон','Кисик','Эрик','Громаш','Зуб-да-Мар','Ванклиф'],
+  'items':['Тотем Борга','Тетрадь Смерти'],'named_animals':['Сосокунь'],
+  'summary':'Сонный психоделический трип на WoW Forever: тетрадь Эдварда, аукционная покупка Боргом Сосокуня, Галедар у тотема, Агонит в Мёртвых Копях, побег Кисика и озвучка орков жрицей Эрик. Эдвард индексирован под существующим тегом Эдвархейд. Сосокунь отмечен как персонаж-рыба этой песни; это не утверждение об уникальном имени игрового вида. Служебные фразы в конце встроенного текста сохранены как в источнике.'},
+ 'Грибной Рок.mp3': {
+  'artist':'kazakhstansupergut','title':'Грибной Рок','genre':'Хард-рок | Хеви-метал | Трэш-метал','language':'Русский',
+  'characters':['Эдвархейд','Борг','Галедар','Агонит','Морверон','Кисик','Эрик','Ванклиф'],
+  'items':['Тотем Борга'],'named_animals':['Сосокунь'],
+  'summary':'Агрессивная рок-версия историй об Эдварде, проигрыше Борга на Сосокуне, вежливом Галедаре, застрявшем в шахте Агоните, Кисике и жрице Эрик. Название Грибной Рок взято из файла и подтверждено Audius; ошибочный встроенный заголовок Грибной Лаг сохранён в метаданных. Записи различаются текстами, длительностью и SHA-256.'},
+ 'СОСОКУНЬ.mp3': {
+  'artist':'Борг','title':'СОСОКУНЬ','genre':'Психоделический рейв | Эйсид-брейкс | Индастриал','language':'Русский',
+  'characters':['Борг'],'items':['Тотем Борга'],'named_animals':['Сосокунь'],
+  'style_note':'Жанры указаны по авторскому заданию psychedelic bass rave / dirty acid breaks / industrial psytrance и встроенным музыкальным ремаркам; отдельный анализ звучания не проводился.',
+  'summary':'Борг рассказывает об аукционном трипе, Сосокуне, тотеме и мести за гибель в Степях. Имя Борга произносится растянутым выкриком; Стивен Сигал упоминается как сравнение. Автор исходных метаданных kazakhstansupergut сохранён; Борг указан как исполнитель-персонаж по авторскому заданию.'},
+})
 ALIASES={'Кисик':['Киссик','Кисик'],'Эдвархейд':['Эдвархэйд','Эдвархейд','Эдвард Хейнд','Эдвард'],
          'Кит’икс':["Кит'икс"],'Туртлашка':['Туртлашки'],'Чёрный Алмаз':['Чёрного Алмаза'],
          'Тотем Борга':['тотем'],'Агонит':['Агони́т','Агонит','AGONIT'],
-         'Тимерион':['Тимерион','Тимерий','Тим']}
+         'Тимерион':['Тимерион','Тимерий','Тим'],
+         'Борг':['Борг','БО-О-О-О-ОРГ'],'Ривендер':['Ривендер','РИ-ВЕН-ДЕР'],
+         'Сосокунь':['Сосокунь','Сосокуня','СО-СО-КУНЬ']}
 
 def dump(path,value):path.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 def tag(tags,key):return ' | '.join(str(x) for f in tags.getall(key) for x in getattr(f,'text',[]))
@@ -118,7 +145,7 @@ def main():
         row.update(genre=draft['genre'],language=draft['language'],characters=' | '.join(draft['characters']),items=' | '.join(draft['items']))
         row['notes']=draft['summary']+' Текст и обложка извлечены из файла. '+draft.get('style_note','Стиль указан по авторским музыкальным пометкам в тексте; отдельный анализ звучания не проводился.')
         proof={}
-        for name in draft['characters']+draft['items']:
+        for name in draft['characters']+draft['items']+draft.get('named_animals',[]):
             match=next((m for alias in ALIASES.get(name,[name]) if (m:=re.search(re.escape(alias),lyrics,re.I))),None)
             if not match and name in draft.get('title_tags',[]):
                 assert any(alias.casefold() in (title+' '+file.name).casefold() for alias in ALIASES.get(name,[name]))
@@ -126,8 +153,7 @@ def main():
                 continue
             assert match,(file.name,name)
             proof[name]=lyrics[max(0,match.start()-65):min(len(lyrics),match.end()+95)]
-        # Lyrics describe people and a magical object, without a named animal.
-        row['named_animals']=''
+        row['named_animals']=' | '.join(draft.get('named_animals',[]))
         images=sorted(tags.getall('APIC'),key=lambda p:int(p.type)!=3)
         paths=[]
         for n,picture in enumerate(images,1):
@@ -148,7 +174,7 @@ def main():
         else:
             row['notes']+=' Проверенная ссылка Audius пока не найдена.'
         rows.append(row);existing_hashes[digest]=row
-        evidence.append({'id':row['id'],'source':'embedded_lyrics_reviewed','characters':{n:proof[n] for n in draft['characters']},'items':{n:proof[n] for n in draft['items']},'named_animals':[]})
+        evidence.append({'id':row['id'],'source':'embedded_lyrics_reviewed','characters':{n:proof[n] for n in draft['characters']},'items':{n:proof[n] for n in draft['items']},'named_animals':draft.get('named_animals',[]),'named_animal_evidence':{n:proof[n] for n in draft.get('named_animals',[])}})
         metadata.append({'relative_path':row['relative_path'],'System.Title':title,'System.Music.Artist':[row['metadata_artist']],
                          'System.Music.AlbumTitle':row['metadata_album'],'System.Media.Duration':round(audio.info.length*10000000),
                          'System.Audio.EncodingBitrate':audio.info.bitrate,'System.Audio.SampleRate':audio.info.sample_rate,

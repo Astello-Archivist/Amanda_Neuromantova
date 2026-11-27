@@ -1,5 +1,5 @@
 {
-  "tracks_checked": 177,
+  "tracks_checked": 182,
   "lyrics_found": [
     "CHD-0005",
     "CHD-0008",
@@ -78,7 +78,12 @@
     "CHD-0174",
     "CHD-0175",
     "CHD-0176",
-    "CHD-0177"
+    "CHD-0177",
+    "CHD-0178",
+    "CHD-0179",
+    "CHD-0180",
+    "CHD-0181",
+    "CHD-0182"
   ],
   "errors": []
 }
