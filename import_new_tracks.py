@@ -123,11 +123,15 @@ def main():
     number=max(int(r['id'].split('-')[1]) for r in rows)+1
     evidence=json.loads((ROOT/'tag_evidence.json').read_text('utf-8'))
     changes=[];skipped=[]
+    exclusion_file=ROOT/'excluded-tracks.json'
+    excluded_hashes={x['sha256'] for x in json.loads(exclusion_file.read_text('utf-8'))} if exclusion_file.exists() else set()
     selected=args.file if args.file else INCOMING.iterdir()
     for file in sorted(selected,key=lambda f:f.name.casefold()):
         assert file.resolve().is_relative_to(SOURCE.resolve()), 'Keep an archived copy in the music collection before importing'
         if file.suffix.lower()!='.mp3':continue
         digest=hashlib.sha256(file.read_bytes()).hexdigest()
+        if digest in excluded_hashes:
+            skipped.append({'file':file.name,'reason':'excluded_at_user_request'});continue
         if digest in existing_hashes:
             skipped.append({'file':file.name,'existing_id':existing_hashes[digest]['id']});continue
         audio=mutagen.File(file);tags=audio.tags

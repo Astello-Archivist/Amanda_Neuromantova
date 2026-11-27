@@ -596,13 +596,6 @@
       "sha256": "3289d3d178b4b0ff0df1912a7089b20b9a6f03f538b8bd407e7b5eeb7b6a8569"
     },
     {
-      "track_id": "CHD-0179",
-      "path": "covers/CHD-0179-1.jpg",
-      "picture_type": 3,
-      "mime": "image/jpeg",
-      "sha256": "b37e6b69adea40c64f16f62b18782907293dac5010d4b0fe8074ae4b7406d01e"
-    },
-    {
       "track_id": "CHD-0180",
       "path": "covers/CHD-0180-1.jpg",
       "picture_type": 3,
