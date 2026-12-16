@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "poolId": "black-hand-cinema-20261216",
+  "mode": "votes",
+  "films": [
+    {
+      "id": "film-01",
+      "votes": 0,
+      "coefficient": 1
+    },
+    {
+      "id": "film-02",
+      "votes": 0,
+      "coefficient": 1
+    },
+    {
+      "id": "film-03",
+      "votes": 0,
+      "coefficient": 1
+    },
+    {
+      "id": "film-04",
+      "votes": 0,
+      "coefficient": 1
+    },
+    {
+      "id": "film-05",
+      "votes": 0,
+      "coefficient": 1
+    },
+    {
+      "id": "film-06",
+      "votes": 0,
+      "coefficient": 1
+    },
+    {
+      "id": "film-07",
+      "votes": 0,
+      "coefficient": 1
+    },
+    {
+      "id": "film-08",
+      "votes": 0,
+      "coefficient": 1
+    },
+    {
+      "id": "film-09",
+      "votes": 0,
+      "coefficient": 1
+    },
+    {
+      "id": "film-10",
+      "votes": 0,
+      "coefficient": 1
+    },
+    {
+      "id": "film-11",
+      "votes": 0,
+      "coefficient": 1
+    }
+  ],
+  "history": []
+}
