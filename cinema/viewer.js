@@ -37,14 +37,21 @@
     if(win){const f=films.get(parts[0].id);result.innerHTML=`<img src="${escape(f.poster)}" alt="Обложка победителя"><p>Сегодня смотрим<br>${escape(f.title)}</p><span>${f.year} · последний оставшийся фильм</span>`;}
     else if(last)result.innerHTML=`<p>Выбыл<br>${escape(films.get(last.id).title)}</p><span>Тур ${state.history.length} · шанс был ${percent(last.probability)}</span>`;
     else result.innerHTML='<p>Кого пощадит колесо?</p><span>Розыгрыш ещё не начат.</span>';
-    $('history-count').textContent=state.history.length?'Проведено туров: '+state.history.length:'Розыгрыш ещё не начат';
-    $('draw-history').innerHTML=state.history.map(h=>`<li><strong>${escape(films.get(h.id).title)}</strong><small>Шанс выбывания в этом туре: ${percent(h.probability)}</small></li>`).join('');
   }
   async function refresh(){
     if(loading)return;loading=true;
     try{
       const response=await fetch('draw-state.json?v='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);
       state=core.validate(await response.json(),pool);render();
+      try{
+        const historyResponse=await fetch('history.json?v='+Date.now(),{cache:'no-store'});if(!historyResponse.ok)throw Error('History HTTP '+historyResponse.status);
+        const history=await historyResponse.json();
+        if(!Array.isArray(history)||!history.every(h=>h&&typeof h.title==='string'&&h.title.trim()&&/^\d{4}-\d{2}-\d{2}$/.test(h.date)&&(!h.year||Number.isInteger(h.year))))throw Error('Invalid history');
+        const ordered=[...history].sort((a,b)=>b.date.localeCompare(a.date));
+        $('cinema-history').innerHTML=ordered.map(h=>`<li><strong>${escape(h.title)}${h.year?' · '+h.year:''}</strong><small><time datetime="${escape(h.date)}">${h.date.split('-').reverse().join('.')}</time></small></li>`).join('');
+        $('cinema-history-empty').hidden=ordered.length>0;
+        $('cinema-history-empty').textContent='Завершённых киновечеров пока нет.';
+      }catch(error){if(!$('cinema-history').children.length){$('cinema-history-empty').hidden=false;$('cinema-history-empty').textContent='История временно недоступна.';}}
       $('publication-status').textContent='Опубликованное состояние · проверено '+new Date().toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});
     }catch(error){
       $('publication-status').textContent=state?'Не удалось проверить обновление. Показано последнее загруженное состояние.':'Не удалось загрузить состояние розыгрыша. Повторите обновление страницы.';
