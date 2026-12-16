@@ -7,6 +7,15 @@
   const percent=n=>new Intl.NumberFormat('ru-RU',{style:'percent',maximumFractionDigits:2}).format(n);
   const number=n=>new Intl.NumberFormat('ru-RU',{maximumSignificantDigits:5}).format(n);
   let state=null, loading=false;
+  async function loadData(path,offlineName){
+    if(location.protocol==='file:'){
+      if(window[offlineName]===undefined)throw Error('Offline data missing');
+      return JSON.parse(JSON.stringify(window[offlineName]));
+    }
+    const response=await fetch(path+'?v='+Date.now(),{cache:'no-store'});
+    if(!response.ok)throw Error('HTTP '+response.status);
+    return response.json();
+  }
   function wheel(parts){
     const canvas=$('cinema-wheel'),ctx=canvas.getContext('2d'),c=canvas.width/2,r=c-12;
     ctx.clearRect(0,0,canvas.width,canvas.height);
@@ -41,11 +50,9 @@
   async function refresh(){
     if(loading)return;loading=true;
     try{
-      const response=await fetch('draw-state.json?v='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);
-      state=core.validate(await response.json(),pool);render();
+      state=core.validate(await loadData('draw-state.json','CINEMA_SNAPSHOT'),pool);render();
       try{
-        const historyResponse=await fetch('history.json?v='+Date.now(),{cache:'no-store'});if(!historyResponse.ok)throw Error('History HTTP '+historyResponse.status);
-        const history=await historyResponse.json();
+        const history=await loadData('history.json','CINEMA_EVENINGS');
         if(!Array.isArray(history)||!history.every(h=>h&&typeof h.title==='string'&&h.title.trim()&&/^\d{4}-\d{2}-\d{2}$/.test(h.date)&&(!h.year||Number.isInteger(h.year))))throw Error('Invalid history');
         const ordered=[...history].sort((a,b)=>b.date.localeCompare(a.date));
         $('cinema-history').innerHTML=ordered.map(h=>`<li><strong>${escape(h.title)}${h.year?' · '+h.year:''}</strong><small><time datetime="${escape(h.date)}">${h.date.split('-').reverse().join('.')}</time></small></li>`).join('');

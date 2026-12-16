@@ -46,6 +46,11 @@
 .film-winner .film-status { color: #e7c68b; }
 .table-note { color: #b7aa9c; font-size: .875rem; margin-top: 17px; }
 .draw-section { border-top: 1px solid #a48c6a55; margin-top: 60px; padding-top: 42px; scroll-margin-top: 25px; }
+.draw-section { position: relative; isolation: isolate; padding: clamp(20px,3vw,42px); border: 1px solid #b1926866; border-radius: 8px; overflow: hidden; background: #101013; }
+.draw-section::before { content: ''; position: absolute; inset: 0; z-index: -2; background: url('cinema-collage.jpg') center / cover no-repeat; opacity: .8; }
+.draw-section::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(110deg,#090a0d44,#090a0d66 52%,#090a0dd9); }
+.draw-console { padding: clamp(16px,2vw,26px); background: #101115d9; border: 1px solid #c09d6944; border-radius: 7px; }
+.draw-section > .eyebrow,.draw-section > h2 { text-shadow: 0 2px 6px #000,0 0 18px #000; }
 .draw-section .eyebrow { margin-bottom: 13px; }
 .draw-layout { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(280px,.85fr); gap: clamp(25px,4vw,65px); align-items: center; margin: 38px 0; }
 .wheel-stage { width: 100%; max-width: 620px; aspect-ratio: 1; position: relative; padding: 10px; margin-inline: auto; border-radius: 50%; background: radial-gradient(circle,#49332a,#171619 70%); border: 1px solid #b3916399; box-shadow: 0 20px 70px #0009,inset 0 0 0 6px #211d1d; }
