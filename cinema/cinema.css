@@ -47,7 +47,7 @@
 .table-note { color: #b7aa9c; font-size: .875rem; margin-top: 17px; }
 .draw-section { border-top: 1px solid #a48c6a55; margin-top: 60px; padding-top: 42px; scroll-margin-top: 25px; }
 .draw-section { position: relative; isolation: isolate; padding: clamp(20px,3vw,42px); border: 1px solid #b1926866; border-radius: 8px; overflow: hidden; background: #101013; }
-.draw-section::before { content: ''; position: absolute; inset: 0; z-index: -2; background: url('cinema-collage.jpg') center / cover no-repeat; opacity: .8; }
+.draw-section::before { content: ''; position: absolute; inset: 0; z-index: -2; background: url('cinema-collage.jpg?v=lettering-v3') center / cover no-repeat; opacity: .8; }
 .draw-section::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(110deg,#090a0d44,#090a0d66 52%,#090a0dd9); }
 .draw-console { padding: clamp(16px,2vw,26px); background: #101115d9; border: 1px solid #c09d6944; border-radius: 7px; }
 .draw-section > .eyebrow,.draw-section > h2 { text-shadow: 0 2px 6px #000,0 0 18px #000; }
