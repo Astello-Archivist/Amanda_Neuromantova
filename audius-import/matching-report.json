@@ -14,23 +14,23 @@
     {
       "handle": "astello",
       "url": "https://audius.co/astello",
-      "public_tracks": 230,
-      "selected_links": 178,
-      "retrieved_at": "2026-11-27T23:05:53.181640+03:00"
+      "public_tracks": 231,
+      "selected_links": 179,
+      "retrieved_at": "2026-11-27T23:21:34.156933+03:00"
     }
   ],
   "catalog_tracks": 181,
-  "audius_tracks": 332,
-  "checked_at": "2026-11-27T23:05:53.181640+03:00",
+  "audius_tracks": 333,
+  "checked_at": "2026-11-27T23:21:34.156933+03:00",
   "duration_tolerance_seconds": 1.1,
   "applied": true,
   "added_links": 4,
   "replaced_links": 0,
   "preferred_profile": "astello",
-  "already_linked": 174,
-  "catalog_audius_links": 178,
-  "confident_matches": 178,
-  "review_count": 3,
+  "already_linked": 175,
+  "catalog_audius_links": 179,
+  "confident_matches": 179,
+  "review_count": 2,
   "duration_corrections": [
     {
       "id": "CHD-0006",
@@ -3586,6 +3586,25 @@
       ]
     },
     {
+      "catalog_id": "CHD-0173",
+      "catalog_file": "Агонит - Восстань.mp3",
+      "catalog_seconds": 196.44,
+      "audius_id": "6NNzQbl",
+      "audius_title": "Агонит - Восстань",
+      "audius_seconds": 196,
+      "audius_url": "https://audius.co/Astello/агонит-восстань",
+      "source_handle": "astello",
+      "delta_seconds": 0.44,
+      "original_file_cid": "baeaaaiqsec776pdvdwncnz4v6bt5tx7z7d3qyow3f62bklmenjs6riarxn5ra",
+      "action": "add",
+      "equivalent_uploads": [
+        {
+          "id": "6NNzQbl",
+          "url": "https://audius.co/Astello/агонит-восстань"
+        }
+      ]
+    },
+    {
       "catalog_id": "CHD-0174",
       "catalog_file": "Вэя - Я ещё жива.mp3",
       "catalog_seconds": 207.6,
@@ -3702,11 +3721,6 @@
   ],
   "review": [
     {
-      "catalog_id": "CHD-0173",
-      "file": "Агонит - Восстань.mp3",
-      "reason": "no_name_and_duration_match"
-    },
-    {
       "catalog_id": "CHD-0176",
       "file": "Эд - Когда я вырасту.mp3",
       "reason": "no_name_and_duration_match"
@@ -3718,7 +3732,6 @@
     }
   ],
   "unlinked_catalog_ids": [
-    "CHD-0173",
     "CHD-0176",
     "CHD-0177"
   ],

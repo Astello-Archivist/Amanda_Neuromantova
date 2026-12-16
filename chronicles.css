@@ -96,6 +96,9 @@ h1 { margin: 0 0 22px; max-width: 1000px; font-size: clamp(43px, 6.6vw, 83px); l
   transition: border-color .18s, background-color .18s;
 }
 .music-door:hover { border-color: #e1bf90; background-color: #35291c; }
+.archive-home .music-door { margin-bottom: 18px; }
+.archive-home .cinema-door { margin-bottom: 56px; background: linear-gradient(110deg,#3b2326ed,#1c1d20ed 72%); border-color: #a76e608a; }
+.cinema-symbol { flex: 0 0 65px; width: 65px; height: 65px; display: grid; place-items: center; border: 1px solid #b0866966; border-radius: 9px; color: #d3a68a; background: repeating-linear-gradient(90deg,transparent 0 8px,#a67e5344 8px 13px,transparent 13px 20px) top/100% 6px no-repeat,#141316; font-size: 30px; }
 .record-symbol {
   position: relative;
   flex: 0 0 65px;
