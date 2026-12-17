@@ -27,14 +27,6 @@ window.CINEMA_POOL = {
       "height": 798
     },
     {
-      "id": "film-04",
-      "title": "Шрек",
-      "year": 2001,
-      "poster": "posters/film-04.jpg",
-      "width": 365,
-      "height": 547
-    },
-    {
       "id": "film-05",
       "title": "Бруно",
       "year": 2009,
